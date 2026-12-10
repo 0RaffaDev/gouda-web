@@ -10,19 +10,19 @@
  *      código de país + área + número. Ej.: "5491123456789").
  */
 
-export const WHATSAPP_NUMERO = "5491123456789"; // ← CAMBIAR por el número real
+export const WHATSAPP_NUMERO = "542615742512" ; // ← CAMBIAR por el número real
 
 export const DATOS_LOCAL = {
   nombre: "GOUDA",
   slogan: "Fiambres y Delicias Gourmet",
-  telefonoDisplay: "+54 9 11 2345-6789",
+  telefonoDisplay: "+54 9 261 5742512",
   email: "hola@gouda.com.ar",
-  instagramHandle: "@gouda.fiambreria",
-  instagramUrl: "https://www.instagram.com/gouda.fiambreria",
-  direccion: "Av. Directorio 1234",
-  localidad: "Caballito · Buenos Aires",
+  instagramHandle: "@gouda.mza",
+  instagramUrl: "https://www.instagram.com/gouda.mza",
+  direccion: "Ing. Krause y 21 de Julio",
+  localidad: "Lujan - Mendoza",
   // Texto de búsqueda para el mapa de Google Maps
-  mapaQuery: "Av. Directorio 1234, Caballito, Buenos Aires",
+  mapaQuery: "Ing. Krause y 21 de Julio - Lujan Mendoza",
   horarios: [
     { dias: "Lunes a Viernes", hora: "9:00 a 20:30" },
     { dias: "Sábados", hora: "9:00 a 21:00" },
