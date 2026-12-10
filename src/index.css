@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/* Paleta Gouda: escala de grises estricta */
+@theme {
+  --color-ink: #111111;
+  --color-charcoal: #1e1e1e;
+  --color-mid: #737373;
+  --color-mist: #f4f4f5;
+  --color-paper: #ffffff;
+
+  --font-display: "Playfair Display", "Georgia", serif;
+  --font-sans: "Inter", ui-sans-system, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Desplaza las secciones ancla para que no queden bajo la navbar fija */
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  @apply bg-paper text-ink font-sans antialiased;
+}
+
+::selection {
+  background: #111111;
+  color: #ffffff;
+}
