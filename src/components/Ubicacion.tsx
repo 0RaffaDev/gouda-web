@@ -24,9 +24,19 @@ export default function Ubicacion() {
           Ubicación y horarios
         </h2>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-5">
-          {/* Datos del local */}
-          <div className="rounded-3xl border border-ink/5 bg-white p-7 shadow-sm sm:p-8 lg:col-span-2">
+        <div className="mt-12 grid gap-6 lg:grid-cols-2">
+          {/* Izquierda: foto del frente + datos del local */}
+          <div className="flex flex-col gap-6">
+            <figure className="group relative h-[280px] overflow-hidden rounded-3xl shadow-sm">
+              <img
+                src="/img/local-vertical.jpeg"
+                alt="Frente del local Gouda con carteles en la vereda"
+                loading="lazy"
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+              />
+            </figure>
+            {/* Datos del local */}
+            <div className="rounded-3xl border border-ink/5 bg-white p-7 shadow-sm sm:p-8">
             <address className="not-italic">
               <h3 className="flex items-center gap-2.5 font-display text-xl font-semibold">
                 <MapPin className="h-5 w-5 text-mid" aria-hidden />
@@ -99,10 +109,12 @@ export default function Ubicacion() {
                 {DATOS_LOCAL.instagramHandle}
               </a>
             </div>
+            </div>
+
           </div>
 
           {/* Mapa (Google Maps sin API key, en escala de grises) */}
-          <div className="min-h-80 overflow-hidden rounded-3xl border border-ink/5 shadow-sm lg:col-span-3">
+          <div className="min-h-80 overflow-hidden rounded-3xl border border-ink/5 shadow-sm lg:h-full">
             <iframe
               title={`Mapa: ${DATOS_LOCAL.nombre} — ${DATOS_LOCAL.direccion}, ${DATOS_LOCAL.localidad}`}
               src={mapaUrl}

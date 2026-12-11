@@ -80,7 +80,7 @@ export default function ElLocal() {
                 src={foto.imagen}
                 alt={foto.alt}
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover grayscale transition-all duration-700 ease-out group-hover:scale-105 group-hover:grayscale-0"
+                className="absolute inset-0 h-full w-full object-cover object-[center_35%] grayscale transition-all duration-700 ease-out group-hover:scale-105 group-hover:grayscale-0"
               />
               <figcaption className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 to-transparent p-4 pt-10 text-xs font-semibold tracking-wide text-white opacity-100 transition-opacity duration-500 md:opacity-0 md:group-hover:opacity-100">
                 {foto.caption}

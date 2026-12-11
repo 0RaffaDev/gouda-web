@@ -91,6 +91,12 @@ export default function Footer() {
               <br />
               {DATOS_LOCAL.localidad}
             </p>
+            <a
+              href={`mailto:${DATOS_LOCAL.email}`}
+              className="mt-2 block text-sm font-medium text-white/75 transition-colors hover:text-white"
+            >
+              {DATOS_LOCAL.email}
+            </a>
           </div>
         </div>
 

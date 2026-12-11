@@ -16,7 +16,7 @@ export const DATOS_LOCAL = {
   nombre: "GOUDA",
   slogan: "Fiambres y Delicias Gourmet",
   telefonoDisplay: "+54 9 261 5742512",
-  email: "hola@gouda.com.ar",
+  email: "gouda.mza@gmail.com",
   instagramHandle: "@gouda.mza",
   instagramUrl: "https://www.instagram.com/gouda.mza",
   direccion: "Ing. Krause y 21 de Julio",
@@ -24,9 +24,8 @@ export const DATOS_LOCAL = {
   // Texto de búsqueda para el mapa de Google Maps
   mapaQuery: "Ing. Krause y 21 de Julio - Lujan Mendoza",
   horarios: [
-    { dias: "Lunes a Viernes", hora: "9:00 a 20:30" },
-    { dias: "Sábados", hora: "9:00 a 21:00" },
-    { dias: "Domingos", hora: "10:00 a 14:00" },
+    { dias: "Lunes a sábado", hora: "9:00 a 14:00 hs y 17:00 a 22:00 hs" },
+    { dias: "Domingos", hora: "Cerrado" },
   ],
 };
 
@@ -88,10 +87,10 @@ export const PICADAS: Picada[] = [
     descripcion:
       "La compañera ideal para una noche de vinos y buena conversación.",
     incluye: [
-      "Queso Gouda y Queso Cremoso",
-      "Jamón Crudo en fetas",
-      "Aceitunas Verdes y Negras",
-      "Pan de campo tostado",
+      "Queso Pategrás y Queso Tybo",
+      "Jamón crudo y Jamón cocido",
+      "Bondiola y Mortadela",
+      "Salame y Aceitunas",
     ],
     precio: 35800,
     imagen: "/img/picada-chica.jpg",
@@ -102,16 +101,16 @@ export const PICADAS: Picada[] = [
     nombre: "Picada Mediana",
     personas: "Para 4 personas",
     descripcion:
-      "Nuestra tabla insignia: variedad generosa de quesos, fiambres y dulces para compartir.",
+      "Nuestra tabla insignia: variedad generosa de quesos y fiambres para compartir.",
     incluye: [
-      "Queso Gouda, Queso Azul y Queso Pategrás",
-      "Jamón Crudo, Salame Tipo Cantimpalo y Bondiola",
-      "Frutos secos, mermelada de higos y aceitunas",
-      "Grisines, pan tostado y focaccia",
+      "Queso Pategrás",
+      "Queso Tybo y Bondiola",
+      "Jamón crudo y Jamón cocido",
+      "Mortadela, Salame y Aceitunas",
     ],
     precio: 64400,
     imagen: "/img/picada-mediana.jpg",
-    alt: "Tabla grande de quesos y fiambres con frutas secas",
+    alt: "Tabla grande de quesos y fiambres",
     destacada: true,
   },
   {
@@ -121,10 +120,10 @@ export const PICADAS: Picada[] = [
     descripcion:
       "Para juntadas numerosas: lo mejor del mostrador en una sola tabla.",
     incluye: [
-      "Selección de quesos del mostrador",
-      "Jamón Crudo, Bondiola, Salame Tipo Milán y Mortadela",
-      "Aceitunas y Berenjenas en Escabeche",
-      "Pan casero, focaccia y grisines",
+      "Queso Tybo",
+      "Queso Pategrás, Bondiola y Mortadela",
+      "Jamón crudo y Jamón cocido",
+      "Salame y Aceitunas",
     ],
     precio: 90200,
     imagen: "/img/picada-grande.jpg",
@@ -603,8 +602,8 @@ export interface FotoGaleria {
 
 export const GALERIA: FotoGaleria[] = [
   {
-    imagen: "/img/local-vertical.jpeg",
-    alt: "Frente del local Gouda con carteles en la vereda",
+    imagen: "/img/mostrador.jpeg",
+    alt: "Interior del local Gouda con el mostrador y el logo en la pared",
     caption: "Nuestro local",
   },
   {
