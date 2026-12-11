@@ -18,10 +18,13 @@ const FILTROS: { id: Filtro; label: string }[] = [
 ];
 
 function TarjetaProducto({ producto }: { producto: Producto }) {
+  const sinPrecio = producto.precio === null;
   const whatsappUrl = linkWhatsApp(
-    `Hola Gouda! Me interesa: ${producto.nombre} (${formatPrecio(
-      producto.precio,
-    )} ${producto.unidad}). ¿Tienen stock?`,
+    sinPrecio
+      ? `Hola Gouda! Me interesa: ${producto.nombre}. ¿Tienen disponibilidad? ¿A qué precio lo tienen?`
+      : `Hola Gouda! Me interesa: ${producto.nombre} (${formatPrecio(
+          producto.precio as number,
+        )}${producto.unidad ? ` ${producto.unidad}` : ""}). ¿Tienen stock?`,
   );
 
   return (
@@ -31,7 +34,9 @@ function TarjetaProducto({ producto }: { producto: Producto }) {
           src={producto.imagen}
           alt={producto.alt}
           loading="lazy"
-          className="h-44 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className={`h-44 w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
+            sinPrecio ? "grayscale" : ""
+          }`}
         />
         <span className="absolute top-3 left-3 rounded-full bg-white/90 px-2.5 py-1 text-[0.6rem] font-bold tracking-[0.14em] text-ink uppercase backdrop-blur-sm">
           {labelCategoria(producto.categoria)}
@@ -51,31 +56,44 @@ function TarjetaProducto({ producto }: { producto: Producto }) {
         <h3 className="font-display text-lg leading-snug font-semibold">
           {producto.nombre}
         </h3>
-        <p className="mt-1 text-[0.65rem] font-semibold tracking-[0.16em] text-mid uppercase">
-          {producto.detalle}
-        </p>
+        {producto.detalle && (
+          <p className="mt-1 text-[0.65rem] font-semibold tracking-[0.16em] text-mid uppercase">
+            {producto.detalle}
+          </p>
+        )}
         <p className="mt-2.5 line-clamp-2 text-sm leading-relaxed text-mid">
           {producto.descripcion}
         </p>
 
         <div className="mt-auto flex items-end justify-between gap-3 pt-5">
-          <p className="leading-none">
-            <span className="font-display text-xl font-semibold">
-              {formatPrecio(producto.precio)}
+          {sinPrecio ? (
+            <span className="inline-flex rounded-full bg-neutral-200 px-3 py-1.5 text-xs font-semibold tracking-wide text-neutral-500 uppercase">
+              Próximamente
             </span>
-            <span className="mt-1 block text-[0.65rem] font-medium tracking-wide text-mid uppercase">
-              {producto.unidad}
-            </span>
-          </p>
+          ) : (
+            <p className="leading-none">
+              <span className="font-display text-xl font-semibold">
+                {formatPrecio(producto.precio as number)}
+              </span>
+              {producto.unidad && (
+                <span className="text-sm font-medium text-mid">
+                  {" "}
+                  {producto.unidad}
+                </span>
+              )}
+            </p>
+          )}
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noreferrer"
-            aria-label={`Pedir ${producto.nombre} por WhatsApp`}
+            aria-label={`${
+              sinPrecio ? "Consultar" : "Pedir"
+            } ${producto.nombre} por WhatsApp`}
             className="inline-flex items-center gap-1.5 rounded-full border border-ink px-3.5 py-2 text-xs font-semibold text-ink transition-colors hover:bg-ink hover:text-white"
           >
             <MessageCircle className="h-3.5 w-3.5" aria-hidden />
-            Pedir
+            {sinPrecio ? "Consultar" : "Pedir"}
           </a>
         </div>
       </div>
