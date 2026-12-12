@@ -79,10 +79,85 @@ function TarjetaPicada({ picada }: { picada: Picada }) {
   );
 }
 
+function TarjetaPicadaDestacada({ picada }: { picada: Picada }) {
+  const whatsappUrl = linkWhatsApp(
+    `Hola Gouda! Quiero pedir la ${picada.nombre}. ¿La tienen disponible?`,
+  );
+
+  return (
+    <article className="group overflow-hidden rounded-3xl border border-ink/10 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-2xl">
+      <div className="relative overflow-hidden">
+        <img
+          src={picada.imagen}
+          alt={picada.alt}
+          loading="lazy"
+          className="h-36 w-full object-cover object-top transition-transform duration-500 group-hover:scale-105 sm:h-48 sm:object-[center_25%] lg:h-64"
+        />
+        <span className="absolute right-4 bottom-4 rounded-full bg-white/90 px-3 py-1 text-[0.65rem] font-bold tracking-[0.14em] text-ink uppercase backdrop-blur-sm">
+          {picada.personas}
+        </span>
+      </div>
+
+      <div className="p-6 sm:p-8">
+        <h3 className="font-display text-2xl font-semibold sm:text-3xl">
+          {picada.nombre}
+        </h3>
+        <p className="mt-2 text-sm leading-relaxed text-mid">
+          {picada.descripcion}
+        </p>
+        {picada.detalle && (
+          <p className="mt-4 inline-flex items-center gap-2 rounded-full bg-paper px-3 py-1.5 text-xs font-semibold text-ink">
+            <Check className="h-3.5 w-3.5 shrink-0 text-mid" aria-hidden />
+            {picada.detalle}
+          </p>
+        )}
+
+        <ul className="mt-5 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
+          {picada.incluye.map((item) => (
+            <li
+              key={item}
+              className="flex items-start gap-2.5 text-sm text-charcoal"
+            >
+              <Check
+                className="mt-0.5 h-4 w-4 shrink-0 text-mid"
+                aria-hidden
+              />
+              {item}
+            </li>
+          ))}
+        </ul>
+
+        <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <p className="flex items-baseline gap-2">
+            <span className="font-display text-3xl font-semibold">
+              {formatPrecio(picada.precio)}
+            </span>
+            <span className="text-xs font-medium tracking-wide text-mid uppercase">
+              precio ref.
+            </span>
+          </p>
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-charcoal sm:w-auto"
+          >
+            <MessageCircle className="h-4 w-4" aria-hidden />
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function Picadas() {
   const whatsappUrl = linkWhatsApp(
     "Hola Gouda! Quiero armar una picada a medida. ¿Me pueden asesorar?",
   );
+
+  const picadasPrincipales = PICADAS.slice(0, 3);
+  const picada20 = PICADAS.find((picada) => picada.id === "picada-20-personas");
 
   return (
     <section id="picadas" className="bg-paper py-20 sm:py-28">
@@ -96,17 +171,23 @@ export default function Picadas() {
             Nuestras Picadas
           </h2>
           <p className="mt-4 leading-relaxed text-mid">
-            Tres tamaños, una misma regla: productos de primera calidad,
+            Cuatro tamaños, una misma regla: productos de primera calidad,
             cortados al momento. Pedí la tuya por WhatsApp y la dejamos
             lista para retirar en el local.
           </p>
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-3">
-          {PICADAS.map((picada) => (
+          {picadasPrincipales.map((picada) => (
             <TarjetaPicada key={picada.id} picada={picada} />
           ))}
         </div>
+
+        {picada20 && (
+          <div className="mx-auto mt-6 max-w-4xl">
+            <TarjetaPicadaDestacada picada={picada20} />
+          </div>
+        )}
 
         <p className="mt-10 text-center text-sm text-mid">
           ¿La querés a medida, con tus quesos y fiambres preferidos?{" "}

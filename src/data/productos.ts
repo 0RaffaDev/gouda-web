@@ -71,6 +71,7 @@ export interface Picada {
   nombre: string;
   personas: string;
   descripcion: string;
+  detalle?: string;
   incluye: string[];
   /** Precio de referencia en ARS. Los botones de WhatsApp incluyen el nombre. */
   precio: number;
@@ -91,6 +92,7 @@ export const PICADAS: Picada[] = [
       "Jamón crudo y Jamón cocido",
       "Bondiola y Mortadela",
       "Salame y Aceitunas",
+      "Queso Azul",
     ],
     precio: 35800,
     imagen: "/img/picada-chica.jpg",
@@ -107,6 +109,7 @@ export const PICADAS: Picada[] = [
       "Queso Tybo y Bondiola",
       "Jamón crudo y Jamón cocido",
       "Mortadela, Salame y Aceitunas",
+      "Queso Azul",
     ],
     precio: 64400,
     imagen: "/img/picada-mediana.jpg",
@@ -124,10 +127,35 @@ export const PICADAS: Picada[] = [
       "Queso Pategrás, Bondiola y Mortadela",
       "Jamón crudo y Jamón cocido",
       "Salame y Aceitunas",
+      "Queso Azul",
     ],
     precio: 90200,
     imagen: "/img/picada-grande.jpg",
     alt: "Picada completa con quesos, fiambres y acompañamientos",
+  },
+  {
+    id: "picada-20-personas",
+    nombre: "Picada para 20 personas",
+    personas: "Para 20 personas",
+    descripcion:
+      "Nuestra tabla más grande: quesos, fiambres y acompañamientos para compartir en grupo.",
+    detalle: "Incluye tabla de madera",
+    incluye: [
+      "Queso Pategrás",
+      "Queso Tybo",
+      "Queso Azul",
+      "Jamón cocido",
+      "Bondiola",
+      "Mortadela bocha",
+      "Salame tipo Milán",
+      "Salamín picado fino",
+      "Tomates Cherry",
+      "Aceitunas",
+      "Pan",
+    ],
+    precio: 146000,
+    imagen: "/img/picada-20-personas.jpeg",
+    alt: "Picada para 20 personas con quesos, fiambres y acompañamientos",
   },
 ];
 
