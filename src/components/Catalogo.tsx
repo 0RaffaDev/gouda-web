@@ -17,6 +17,32 @@ const FILTROS: { id: Filtro; label: string }[] = [
   ...CATEGORIAS.map((c) => ({ id: c.id as Filtro, label: c.label })),
 ];
 
+/**
+ * Encuadre puntual para las fotos verticales de Conservas y Salsas:
+ * desplaza el foco hacia la etiqueta del frasco/botella y aplica un
+ * zoom leve para que el envase principal gane protagonismo.
+ */
+const ENCUADRE_IMAGEN: Record<string, string> = {
+  "pasta-de-ajo": "object-[50%_78%] scale-[1.08] group-hover:scale-[1.12]",
+  "pasta-de-aceitunas-negras":
+    "object-[50%_78%] scale-[1.05] group-hover:scale-[1.09]",
+  "cherry-asado-en-oliva":
+    "object-[50%_77%] scale-[1.1] group-hover:scale-[1.14]",
+  "ajos-asados-en-aceite":
+    "object-[50%_88%] scale-[1.08] group-hover:scale-[1.12]",
+  "pesto-de-albahaca":
+    "object-[50%_70%] scale-[1.08] group-hover:scale-[1.12]",
+  "salsa-mostaza-ahumada":
+    "object-[50%_60%] scale-[1.06] group-hover:scale-[1.1]",
+  "berenjenas-en-escabeche":
+    "object-[50%_62%] scale-[1.06] group-hover:scale-[1.1]",
+  "porotos-en-escabeche":
+    "object-[50%_77%] scale-[1.04] group-hover:scale-[1.08]",
+  "salsa-teriyaki": "object-[50%_60%] scale-[1.1] group-hover:scale-[1.14]",
+  "cerezas-al-marrasquino":
+    "object-[50%_82%] scale-[1.04] group-hover:scale-[1.08]",
+};
+
 function TarjetaProducto({ producto }: { producto: Producto }) {
   const sinPrecio = producto.precio === null;
   const whatsappUrl = linkWhatsApp(
@@ -34,9 +60,9 @@ function TarjetaProducto({ producto }: { producto: Producto }) {
           src={producto.imagen}
           alt={producto.alt}
           loading="lazy"
-          className={`h-44 w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
+          className={`h-44 w-full object-cover transition-transform duration-500 ${
             sinPrecio ? "grayscale" : ""
-          }`}
+          } ${ENCUADRE_IMAGEN[producto.id] ?? "group-hover:scale-105"}`}
         />
         <span className="absolute top-3 left-3 rounded-full bg-white/90 px-2.5 py-1 text-[0.6rem] font-bold tracking-[0.14em] text-ink uppercase backdrop-blur-sm">
           {labelCategoria(producto.categoria)}

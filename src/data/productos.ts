@@ -194,8 +194,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Pasta semidura",
     precio: 20000,
     unidad: "/ kg",
-    imagen: "/img/queso-barra-prato.jpg",
-    alt: "Tabla con fetas de quesos duros y semiduros recién cortados",
+    imagen: "/img/queso-barra.jpeg",
+    alt: "Bloque de queso de barra con fetas enrolladas",
   },
   {
     id: "queso-cheddar",
@@ -206,7 +206,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Pasta dura",
     precio: 23000,
     unidad: "/ kg",
-    imagen: "/img/queso-cheddar.jpg",
+    imagen: "/img/queso-cheddar.jpeg",
     alt: "Tabla de quesos con fetas anaranjadas de cheddar al centro",
   },
   {
@@ -231,8 +231,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Pasta blanda",
     precio: 16000,
     unidad: "/ kg",
-    imagen: "/img/queso-cremoso.jpg",
-    alt: "Tabla de quesos y fiambres con queso cortado en cubos al centro",
+    imagen: "/img/queso-cremoso.jpeg",
+    alt: "Bloque de queso cremoso en un plato, con fetas cortadas",
   },
   {
     id: "queso-brie",
@@ -255,8 +255,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Madurado",
     precio: 29000,
     unidad: "/ kg",
-    imagen: "/img/queso-reggianito.jpg",
-    alt: "Rueda grande de queso duro siendo cortada por un maestro quesero",
+    imagen: "/img/queso-reggianito.jpeg",
+    alt: "Trozos de queso duro madurado sobre madera",
   },
   {
     id: "queso-azul",
@@ -279,8 +279,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Pasta semidura",
     precio: 30000,
     unidad: "/ kg",
-    imagen: "/img/queso-pategras.jpg",
-    alt: "Tabla de quesos con fetas triangulares de queso semiduro amarillo",
+    imagen: "/img/queso-pategras.jpeg",
+    alt: "Trozos de queso semiduro con ojos",
   },
 
   // ── Fiambres y embutidos ──
@@ -305,8 +305,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Cocido",
     precio: 24000,
     unidad: "/ kg",
-    imagen: "/img/jamon-crudo.jpg",
-    alt: "Fetas de jamón envasadas al vacío",
+    imagen: "/img/jamon-cocido.jpeg",
+    alt: "Bloque de jamón cocido rosado siendo feteado sobre una tabla",
   },
   {
     id: "lomo-finas-hierbas",
@@ -317,8 +317,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Con finas hierbas",
     precio: 45000,
     unidad: "/ kg",
-    imagen: "/img/lomo-fetas.jpg",
-    alt: "Corte de un lomo curado al momento en la fiambrera",
+    imagen: "/img/lomo-de-cerdo-con-finas-hierbas.jpeg",
+    alt: "Lomo de cerdo con finas hierbas feteado sobre una tabla de madera",
   },
   {
     id: "salamin",
@@ -329,8 +329,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Picado fino o grueso",
     precio: 49000,
     unidad: "/ kg",
-    imagen: "/img/salamin-fetas.jpg",
-    alt: "Rebanadas de salame servidas sobre una tabla de quesos y fiambres",
+    imagen: "/img/salamin.jpeg",
+    alt: "Salamines enteros y feteados sobre una tabla de madera",
   },
   {
     id: "bondiola",
@@ -352,8 +352,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Salame curado",
     precio: 29000,
     unidad: "/ kg",
-    imagen: "/img/salame-cantimpalo.jpg",
-    alt: "Manos cortando salame curado al momento en la fiambrera",
+    imagen: "/img/cantimpalo.jpeg",
+    alt: "Salame tipo cantimpalo feteado, con pimentón al lado",
   },
   {
     id: "salame-peperoni",
@@ -364,8 +364,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Salame curado",
     precio: 38000,
     unidad: "/ kg",
-    imagen: "/img/peperoni-fetas.jpg",
-    alt: "Rebanadas de salame tipo peperoni sobre una tabla de fiambres",
+    imagen: "/img/peperoni.jpeg",
+    alt: "Rebanadas de salame tipo peperoni sobre una tabla de corte",
   },
   {
     id: "salame-milan",
@@ -397,8 +397,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Embutido",
     precio: 18000,
     unidad: "/ kg",
-    imagen: "/img/salchichon-primavera.jpg",
-    alt: "Tabla de picada con embutidos en rebanadas y quesos",
+    imagen: "/img/salchichon-primavera.jpeg",
+    alt: "Fetas de salchichón primavera con vegetales sobre fondo blanco",
   },
 
   // ── Encurtidos ──
@@ -437,8 +437,8 @@ export const PRODUCTOS: Producto[] = [
     detalle: "80 g",
     precio: 4500,
     unidad: "",
-    imagen: "/img/pasta-de-ajo.jpg",
-    alt: "Frasco de conserva artesanal con piezas en aceite",
+    imagen: "/img/pasta-de-ajo.jpeg",
+    alt: "Frasco de pasta de ajo con su etiqueta",
   },
   {
     id: "pasta-de-aceitunas-negras",
@@ -449,7 +449,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "300 g",
     precio: 6800,
     unidad: "",
-    imagen: "/img/pasta-de-aceitunas-negras.jpg",
+    imagen: "/img/pasta-de-aceitunas-negras.jpeg",
     alt: "Frasco de aceitunas en aceite, base de la pasta de aceitunas negras",
   },
   {
@@ -461,7 +461,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "350 g",
     precio: 7200,
     unidad: "",
-    imagen: "/img/cherry-asado.jpg",
+    imagen: "/img/cherry-asado.jpeg",
     alt: "Frascos de conservas artesanales en aceite con tapa roja",
   },
   {
@@ -473,7 +473,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "",
     precio: 7500,
     unidad: "",
-    imagen: "/img/ajos-asados.jpg",
+    imagen: "/img/ajos-asados.jpeg",
     alt: "Frasco de conserva artesanal con piezas pálidas en aceite",
   },
   {
@@ -484,7 +484,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "230 g",
     precio: 7000,
     unidad: "",
-    imagen: "/img/pesto-albahaca.jpg",
+    imagen: "/img/pesto-albahaca.jpeg",
     alt: "Frascos de conservas artesanales, uno con preparación verde oscura",
   },
   {
@@ -496,7 +496,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "250 g",
     precio: 4500,
     unidad: "",
-    imagen: "/img/salsa-mostaza.jpg",
+    imagen: "/img/salsa-mostaza.jpeg",
     alt: "Frascos de salsa y conservas artesanales en vidrio",
   },
   {
@@ -508,7 +508,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "640 g",
     precio: 12000,
     unidad: "",
-    imagen: "/img/berenjenas-escabeche.jpg",
+    imagen: "/img/berenjenas-escabeche.jpeg",
     alt: "Frascos de berenjenas y verduras en escabeche",
   },
   {
@@ -519,7 +519,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "200 g",
     precio: 6500,
     unidad: "",
-    imagen: "/img/porotos-escabeche.jpg",
+    imagen: "/img/porotos-escabeche.jpeg",
     alt: "Frasco de conserva con piezas redondas en aceite",
   },
   {
@@ -530,7 +530,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "250 ml",
     precio: 5000,
     unidad: "",
-    imagen: "/img/salsa-teriyaki.jpg",
+    imagen: "/img/salsa-teriyaki.jpeg",
     alt: "Frascos de conservas con salsas artesanales oscuras",
   },
   {
@@ -541,7 +541,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "300 g",
     precio: 9000,
     unidad: "",
-    imagen: "/img/cerezas-marrasquino.jpg",
+    imagen: "/img/cerezas-marrasquino.jpeg",
     alt: "Frascos de conservas con frutas en almíbar y tapa roja",
   },
 
