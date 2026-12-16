@@ -18,11 +18,17 @@ const FILTROS: { id: Filtro; label: string }[] = [
 ];
 
 /**
- * Encuadre puntual para las fotos verticales de Conservas y Salsas:
- * desplaza el foco hacia la etiqueta del frasco/botella y aplica un
- * zoom leve para que el envase principal gane protagonismo.
+ * Encuadre puntual para fotos verticales o cuadradas (Conservas y Salsas,
+ * vino Ruca Malen): desplaza el foco hacia la etiqueta del envase y, cuando
+ * hace falta, aplica un zoom leve para dar protagonismo al producto.
  */
 const ENCUADRE_IMAGEN: Record<string, string> = {
+  "ruca-malen-capitulo-dos-cabernet-franc": "object-[50%_58%]",
+  "nieto-senetiner-don-nicanor-blend": "object-[50%_76%]",
+  "don-nicanor-malbec": "object-[50%_100%]",
+  "nieto-senetiner-emilia-cabernet-sauvignon": "object-[50%_70%]",
+  "los-durmientes-malbec": "object-[50%_63%]",
+  "cordero-con-piel-de-lobo": "object-[50%_64%]",
   "pasta-de-ajo": "object-[50%_78%] scale-[1.08] group-hover:scale-[1.12]",
   "pasta-de-aceitunas-negras":
     "object-[50%_78%] scale-[1.05] group-hover:scale-[1.09]",

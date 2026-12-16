@@ -555,7 +555,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Cabernet Franc",
     precio: 23000,
     unidad: "",
-    imagen: "/img/vino-cabernet-franc.jpg",
+    imagen: "/img/vino-cabernet-franc.jpeg",
     alt: "Vino tinto cayendo en una copa",
   },
   {
@@ -567,7 +567,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Blend",
     precio: 26000,
     unidad: "",
-    imagen: "/img/vino-blend.jpg",
+    imagen: "/img/vino-don-nicanor-blend.jpeg",
     alt: "Botellas de vino guardadas en una cava",
   },
   {
@@ -579,7 +579,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Malbec",
     precio: 26000,
     unidad: "",
-    imagen: "/img/vino-don-nicanor-malbec.jpg",
+    imagen: "/img/vino-don-nicanor-malbec.jpeg",
     alt: "Vino tinto siendo servido en una copa",
     destacado: true,
   },
@@ -592,7 +592,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Cabernet Sauvignon",
     precio: 14000,
     unidad: "",
-    imagen: "/img/vino-emilia.jpg",
+    imagen: "/img/vino-emilia.jpeg",
     alt: "Cava amplia con botellas de vino de guarda",
   },
   {
@@ -604,7 +604,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "Malbec",
     precio: 14000,
     unidad: "",
-    imagen: "/img/vino-los-durmientes.jpg",
+    imagen: "/img/vino-los-durmientes.jpeg",
     alt: "Botellas de vino guardadas en estanterías de bodega",
   },
   {
@@ -615,7 +615,7 @@ export const PRODUCTOS: Producto[] = [
     detalle: "",
     precio: 7200,
     unidad: "",
-    imagen: "/img/vino-cordero.jpg",
+    imagen: "/img/vino-cordero.jpeg",
     alt: "Vino tinto servido en copas",
   },
 ];
